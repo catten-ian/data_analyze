@@ -1,0 +1,283 @@
+{
+  "data_info": {
+    "total_samples": 20005,
+    "total_features": 13,
+    "features": [
+      "Student_ID",
+      "Age",
+      "Gender",
+      "Academic_Level",
+      "Country",
+      "Avg_Daily_Usage_Hours",
+      "Most_Used_Platform",
+      "Affects_Academic_Performance",
+      "Sleep_Hours_Per_Night",
+      "Mental_Health_Score",
+      "Relationship_Status",
+      "Conflicts_Over_Social_Media",
+      "Addicted_Score"
+    ]
+  },
+  "machine_learning": {
+    "RandomForest": {
+      "accuracy": 0.9022744313921519,
+      "auc": 0.75
+    }
+  },
+  "platform_analysis": {
+    "用户数量": {
+      "Facebook": 2762,
+      "Instagram": 4698,
+      "KakaoTalk": 333,
+      "LINE": 190,
+      "LinkedIn": 1540,
+      "Snapchat": 1504,
+      "TikTok": 3596,
+      "Twitter": 1953,
+      "VKontakte": 358,
+      "WeChat": 410,
+      "WhatsApp": 2651,
+      "YouTube": 10
+    },
+    "平均使用时长": {
+      "Facebook": 4.7,
+      "Instagram": 4.68,
+      "KakaoTalk": 4.61,
+      "LINE": 4.68,
+      "LinkedIn": 4.72,
+      "Snapchat": 4.67,
+      "TikTok": 4.74,
+      "Twitter": 4.76,
+      "VKontakte": 4.66,
+      "WeChat": 4.75,
+      "WhatsApp": 4.76,
+      "YouTube": 4.08
+    },
+    "平均心理健康": {
+      "Facebook": 6.06,
+      "Instagram": 6.05,
+      "KakaoTalk": 6.03,
+      "LINE": 6.14,
+      "LinkedIn": 6.03,
+      "Snapchat": 6.03,
+      "TikTok": 6.03,
+      "Twitter": 6.08,
+      "VKontakte": 6.06,
+      "WeChat": 6.05,
+      "WhatsApp": 6.02,
+      "YouTube": 6.6
+    },
+    "平均成瘾评分": {
+      "Facebook": 5.74,
+      "Instagram": 5.73,
+      "KakaoTalk": 5.76,
+      "LINE": 5.58,
+      "LinkedIn": 5.66,
+      "Snapchat": 5.71,
+      "TikTok": 5.81,
+      "Twitter": 5.71,
+      "VKontakte": 5.75,
+      "WeChat": 5.69,
+      "WhatsApp": 5.78,
+      "YouTube": 6.1
+    },
+    "平均睡眠时间": {
+      "Facebook": 7.03,
+      "Instagram": 7.01,
+      "KakaoTalk": 7.02,
+      "LINE": 7.03,
+      "LinkedIn": 7.01,
+      "Snapchat": 7.01,
+      "TikTok": 7.0,
+      "Twitter": 7.01,
+      "VKontakte": 7.22,
+      "WeChat": 7.02,
+      "WhatsApp": 6.97,
+      "YouTube": 6.35
+    },
+    "平均冲突次数": {
+      "Facebook": 2.69,
+      "Instagram": 2.65,
+      "KakaoTalk": 2.73,
+      "LINE": 2.64,
+      "LinkedIn": 2.6,
+      "Snapchat": 2.7,
+      "TikTok": 2.69,
+      "Twitter": 2.68,
+      "VKontakte": 2.72,
+      "WeChat": 2.7,
+      "WhatsApp": 2.75,
+      "YouTube": 2.2
+    },
+    "学术影响比例(%)": {
+      "Facebook": 64.4,
+      "Instagram": 64.9,
+      "KakaoTalk": 61.9,
+      "LINE": 61.6,
+      "LinkedIn": 63.5,
+      "Snapchat": 65.2,
+      "TikTok": 66.8,
+      "Twitter": 64.9,
+      "VKontakte": 63.7,
+      "WeChat": 62.9,
+      "WhatsApp": 66.0,
+      "YouTube": 30.0
+    }
+  },
+  "clustering": {
+    "cluster_stats": {
+      "平均年龄": {
+        "0": 21.0,
+        "1": 22.96,
+        "2": 19.87,
+        "3": 19.43
+      },
+      "平均使用时长": {
+        "0": 2.89,
+        "1": 5.24,
+        "2": 5.73,
+        "3": 5.11
+      },
+      "平均心理健康": {
+        "0": 6.17,
+        "1": 6.09,
+        "2": 4.96,
+        "3": 6.74
+      },
+      "平均成瘾评分": {
+        "0": 3.63,
+        "1": 6.39,
+        "2": 6.85,
+        "3": 6.2
+      },
+      "平均睡眠时间": {
+        "0": 7.09,
+        "1": 7.09,
+        "2": 6.83,
+        "3": 6.99
+      },
+      "平均冲突次数": {
+        "0": 1.1,
+        "1": 3.2,
+        "2": 3.44,
+        "3": 3.05
+      },
+      "人数": {
+        "0": 5015,
+        "1": 5920,
+        "2": 4034,
+        "3": 5036
+      }
+    },
+    "cluster_descriptions": {
+      "0": "均衡型用户",
+      "1": "重度使用者",
+      "2": "轻度使用者",
+      "3": "问题用户"
+    }
+  },
+  "country_analysis": {
+    "样本数量": {
+      "Australia": 646,
+      "Bangladesh": 716,
+      "Brazil": 640,
+      "Canada": 625,
+      "Germany": 685,
+      "India": 675,
+      "Japan": 639,
+      "South Korea": 649,
+      "UK": 677,
+      "USA": 716
+    },
+    "平均使用时长": {
+      "Australia": 4.75,
+      "Bangladesh": 4.73,
+      "Brazil": 4.61,
+      "Canada": 4.69,
+      "Germany": 4.69,
+      "India": 4.9,
+      "Japan": 4.73,
+      "South Korea": 4.57,
+      "UK": 4.57,
+      "USA": 4.93
+    },
+    "平均心理健康": {
+      "Australia": 6.11,
+      "Bangladesh": 6.02,
+      "Brazil": 6.03,
+      "Canada": 6.03,
+      "Germany": 6.0,
+      "India": 6.04,
+      "Japan": 6.12,
+      "South Korea": 6.01,
+      "UK": 6.06,
+      "USA": 5.99
+    },
+    "平均成瘾评分": {
+      "Australia": 5.74,
+      "Bangladesh": 5.76,
+      "Brazil": 5.58,
+      "Canada": 5.68,
+      "Germany": 5.7,
+      "India": 5.86,
+      "Japan": 5.7,
+      "South Korea": 5.75,
+      "UK": 5.7,
+      "USA": 6.0
+    },
+    "平均睡眠时间": {
+      "Australia": 7.04,
+      "Bangladesh": 6.95,
+      "Brazil": 7.07,
+      "Canada": 7.07,
+      "Germany": 7.11,
+      "India": 6.96,
+      "Japan": 7.09,
+      "South Korea": 7.1,
+      "UK": 6.96,
+      "USA": 6.88
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Avg_Daily_Usage_Hours",
+      "importance": 0.4318404734208723
+    },
+    {
+      "feature": "Addicted_Score",
+      "importance": 0.20907866477380507
+    },
+    {
+      "feature": "Conflicts_Over_Social_Media",
+      "importance": 0.11431490011278879
+    },
+    {
+      "feature": "Sleep_Hours_Per_Night",
+      "importance": 0.090321009104234
+    },
+    {
+      "feature": "Most_Used_Platform_encoded",
+      "importance": 0.03933338791361141
+    },
+    {
+      "feature": "Age",
+      "importance": 0.036946370307827964
+    },
+    {
+      "feature": "Mental_Health_Score",
+      "importance": 0.03015445648239337
+    },
+    {
+      "feature": "Relationship_Status_encoded",
+      "importance": 0.018467635980572727
+    },
+    {
+      "feature": "Academic_Level_encoded",
+      "importance": 0.0161439412123554
+    },
+    {
+      "feature": "Gender_encoded",
+      "importance": 0.013399160691538979
+    }
+  ]
+}

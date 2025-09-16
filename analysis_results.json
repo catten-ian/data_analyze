@@ -1,0 +1,70 @@
+{
+  "basic_stats": {
+    "total_students": 20005,
+    "avg_daily_usage": 4.714906116005299,
+    "avg_mental_health": 6.044988752811797,
+    "avg_addiction_score": 5.74016495876031,
+    "avg_sleep_hours": 7.011276271664683,
+    "academic_affected_percentage": 65.05873531617095
+  },
+  "platform_analysis": {
+    "Instagram": 4698,
+    "TikTok": 3596,
+    "Facebook": 2762,
+    "WhatsApp": 2651,
+    "Twitter": 1953,
+    "LinkedIn": 1540,
+    "Snapchat": 1504,
+    "WeChat": 410,
+    "VKontakte": 358,
+    "KakaoTalk": 333,
+    "LINE": 190,
+    "YouTube": 10
+  },
+  "demographics": {
+    "gender": {
+      "Male": 10005,
+      "Female": 10000
+    },
+    "academic_level": {
+      "Undergraduate": 10872,
+      "Graduate": 5360,
+      "High School": 3773
+    }
+  },
+  "correlations": {
+    "usage_mental_health": -0.05058500953091612,
+    "usage_addiction": 0.515508343848556,
+    "sleep_mental_health": 0.0203668769077203,
+    "addiction_mental_health": -0.06718995314257821
+  },
+  "risk_groups": {
+    "high_usage_count": 3154,
+    "high_addiction_count": 2482,
+    "low_mental_health_count": 6050
+  },
+  "platform_addiction_scores": {
+    "YouTube": 6.1,
+    "TikTok": 5.811179087875417,
+    "WhatsApp": 5.778574122972463,
+    "KakaoTalk": 5.75975975975976,
+    "VKontakte": 5.748603351955308,
+    "Facebook": 5.735336712527154,
+    "Instagram": 5.726053639846743,
+    "Snapchat": 5.707446808510638,
+    "Twitter": 5.706093189964157,
+    "WeChat": 5.685365853658537,
+    "LinkedIn": 5.661038961038961,
+    "LINE": 5.578947368421052
+  },
+  "relationship_analysis": {
+    "Single": 9928,
+    "In Relationship": 7172,
+    "Complicated": 2905
+  },
+  "conclusions": [
+    "学生社交媒体使用时间较高（平均4.7小时），需要关注时间管理",
+    "超过一半学生(65.1%)认为社交媒体影响学术表现",
+    "学生心理健康水平需要关注（平均6.0/10）"
+  ]
+}
